@@ -1,0 +1,3 @@
+{"name":"halostar-server","type":"module","scripts":{"start":"JWT_SECRET=${JWT_SECRET:?set JWT_SECRET} node src/server.js","test":"node --test tests/*.test.js"},
+"dependencies":{"bcryptjs":"^2.4.3","better-sqlite3":"^11.3.0","cookie-parser":"^1.4.6","express":"^4.21.0","jsonwebtoken":"^9.0.2"},
+"devDependencies":{"supertest":"^7.0.0"}}
